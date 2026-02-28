@@ -1,0 +1,10 @@
+services:
+    db:
+        image: pgvector/pgvector:pg18
+        environment:
+            POSTGRES_USER: root
+            POSTGRES_PASSWORD: root
+            POSTGRES_DB: main
+        ports:
+            - "5432:5432"
+
